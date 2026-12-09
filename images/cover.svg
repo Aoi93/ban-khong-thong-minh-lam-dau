@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="800" height="300" rx="16" fill="#1f2a44"/>
+  <g transform="translate(120,150)">
+    <ellipse cx="0" cy="0" rx="85" ry="70" fill="#f4b6c2"/>
+    <path d="M-40,-60 C-10,-30 -10,30 -40,60 M10,-68 C40,-30 40,30 10,68 M-80,-10 C-50,0 -50,10 -80,20 M80,-10 C50,0 50,10 80,20" stroke="#c9738a" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <text x="0" y="12" font-size="64" text-anchor="middle" fill="#1f2a44" font-weight="bold">?</text>
+  </g>
+  <text x="250" y="125" font-size="38" fill="#ffffff" font-weight="bold">Bạn Không Thông Minh</text>
+  <text x="250" y="173" font-size="38" fill="#ffffff" font-weight="bold">Lắm Đâu</text>
+  <text x="250" y="215" font-size="20" fill="#9fb3d9">Những cái bẫy trong chính bộ não của bạn</text>
+</svg>

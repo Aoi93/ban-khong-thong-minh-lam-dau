@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="260" rx="14" fill="#fff8e7"/>
+  <g transform="translate(60,50)">
+    <rect width="260" height="150" rx="12" fill="#ffffff" stroke="#e0c27a" stroke-width="3"/>
+    <text x="130" y="45" font-size="20" text-anchor="middle" fill="#555">Áo khoác</text>
+    <text x="130" y="85" font-size="26" text-anchor="middle" fill="#999" text-decoration="line-through">2.000.000đ</text>
+    <text x="130" y="125" font-size="34" text-anchor="middle" fill="#d93025" font-weight="bold">900.000đ</text>
+  </g>
+  <text x="350" y="130" font-size="40" text-anchor="middle" fill="#555">→</text>
+  <g transform="translate(400,50)">
+    <rect width="240" height="150" rx="12" fill="#ffffff" stroke="#e0c27a" stroke-width="3"/>
+    <text x="120" y="60" font-size="22" text-anchor="middle" fill="#333">"Rẻ quá,</text>
+    <text x="120" y="92" font-size="22" text-anchor="middle" fill="#333">mua luôn!"</text>
+    <text x="120" y="130" font-size="16" text-anchor="middle" fill="#888">(giá thật chỉ đáng 500k)</text>
+  </g>
+  <text x="350" y="240" font-size="16" text-anchor="middle" fill="#8a6d1d">Con số đầu tiên neo suy nghĩ của bạn</text>
+</svg>

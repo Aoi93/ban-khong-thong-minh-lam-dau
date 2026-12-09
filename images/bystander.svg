@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="260" rx="14" fill="#eef4ff"/>
+  <g fill="#5b7fc7">
+    <circle cx="90" cy="100" r="16"/><rect x="74" y="120" width="32" height="55" rx="10"/>
+    <circle cx="170" cy="100" r="16"/><rect x="154" y="120" width="32" height="55" rx="10"/>
+    <circle cx="250" cy="100" r="16"/><rect x="234" y="120" width="32" height="55" rx="10"/>
+    <circle cx="430" cy="100" r="16"/><rect x="414" y="120" width="32" height="55" rx="10"/>
+    <circle cx="510" cy="100" r="16"/><rect x="494" y="120" width="32" height="55" rx="10"/>
+    <circle cx="590" cy="100" r="16"/><rect x="574" y="120" width="32" height="55" rx="10"/>
+  </g>
+  <g fill="#d93025">
+    <circle cx="340" cy="190" r="16"/><rect x="300" y="215" width="80" height="22" rx="10"/>
+  </g>
+  <g font-size="30" fill="#333" text-anchor="middle">
+    <text x="90" y="75">💭</text><text x="170" y="75">💭</text><text x="250" y="75">💭</text>
+    <text x="430" y="75">💭</text><text x="510" y="75">💭</text><text x="590" y="75">💭</text>
+  </g>
+  <text x="340" y="40" font-size="20" text-anchor="middle" fill="#333">"Chắc có ai đó gọi cấp cứu rồi..."</text>
+  <text x="340" y="255" font-size="14" text-anchor="middle" fill="#888">Càng đông người, càng ít người ra tay</text>
+</svg>

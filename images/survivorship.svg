@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 280" font-family="Helvetica, Arial, sans-serif">
+  <rect width="700" height="280" rx="14" fill="#eef7f0"/>
+  <g transform="translate(350,125)">
+    <ellipse cx="0" cy="0" rx="150" ry="22" fill="#8fa3b8"/>
+    <polygon points="-20,-5 -90,-85 -55,-85 20,-5" fill="#8fa3b8"/>
+    <polygon points="-20,5 -90,85 -55,85 20,5" fill="#8fa3b8"/>
+    <polygon points="125,-5 155,-45 140,-45 105,-5" fill="#8fa3b8"/>
+    <polygon points="125,5 155,45 140,45 105,5" fill="#8fa3b8"/>
+    <g fill="#d93025">
+      <circle cx="-70" cy="-60" r="5"/><circle cx="-60" cy="-70" r="5"/><circle cx="-75" cy="60" r="5"/>
+      <circle cx="-30" cy="-3" r="5"/><circle cx="60" cy="8" r="5"/><circle cx="100" cy="-8" r="5"/>
+      <circle cx="-110" cy="0" r="5"/><circle cx="30" cy="-5" r="5"/>
+    </g>
+  </g>
+  <text x="350" y="40" font-size="20" text-anchor="middle" fill="#333">Máy bay trở về: lỗ đạn nằm ở đâu?</text>
+  <text x="350" y="245" font-size="16" text-anchor="middle" fill="#333">Cần gia cố chỗ KHÔNG có lỗ đạn: máy bay trúng chỗ đó đã không về được.</text>
+  <text x="350" y="268" font-size="13" text-anchor="middle" fill="#777">(Câu chuyện kinh điển về nhà thống kê Abraham Wald, Thế chiến II)</text>
+</svg>
